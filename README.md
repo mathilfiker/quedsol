@@ -29,14 +29,10 @@ QUEDSol allows the user to rapidly generate electronic descriptors representativ
 If you use QUEDSol in your research, please cite the original publication:
 
 ```bibtex
-@article{QUEDSol2026,
-  title   = {From Vacuum Geometry to Solution-Phase Electronic Properties and Thermodynamics via Equivariant Neural Networks},
-  author  = {Author, A. and Author, B. and Author, C.},
-  journal = {Journal Name},
-  year    = {2026},
-  volume  = {XX},
-  pages   = {XXX--XXX},
-  doi     = {10.XXXX/XXXXXX}
+@article{hilfiker2026vacuum,
+  title={From Vacuum Geometry to Solution-Phase Electronic Properties and Thermodynamics via Equivariant Neural Networks},
+  author={Hilfiker, Mathias and D’Amore, Lorenzo and Van Rompaey, Dries and Klähn, Marco and Engkvist, Ola and Tkatchenko, Alexandre and Medrano Sandonas, Leonardo},
+  year={2026}
 }
 ```
 
